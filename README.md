@@ -64,4 +64,4 @@ The Notion CSV includes columns: Day, Date, Platform, Format, Content Pillar, Po
 
 ---
 
-Built by [The Label AI Studios PH](https://instagram.com/thelabelaistudios.ph)
+Built by Rana Mahmod (Contact: mahmodrana24@gmail.com)
